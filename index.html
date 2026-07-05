@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="pt-BR" prefix="og: http://ogp.me/ns#">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    
+    <title>Jhol & suas aves | Guia de Calopsitas & Consultoria VIP</title>
+    <meta name="description" content="Guia Completo para Criar Calopsitas do Jhol & suas aves. Tudo sobre alimentação, manejo, amansamento, saúde e consultoria online especializada.">
+    <meta name="keywords" content="calopsitas, jhol e suas aves, criar calopsitas, amansar calopsita, alimentação aves, ração extrusada, consultoria calopsitas, ebook calopsitas">
+    <meta name="author" content="Jhol & suas aves">
+    <meta name="robots" content="index, follow">
+
+    <meta name="theme-color" content="#F4F7F6" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0C192E" media="(prefers-color-scheme: dark)">
+
+    <meta property="og:title" content="Jhol & suas aves | Guia Completo & Consultoria">
+    <meta property="og:description" content="Tudo o que você precisa saber para oferecer saúde, felicidade e qualidade de vida para sua calopsita!">
+    <meta property="og:image" content="./logo-jhol.jpeg">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Jhol & suas aves - Consultoria e E-book",
+      "image": "./logo-jhol.jpeg",
+      "description": "Consultoria online e Guia Completo focado em manejo, amansamento, reprodução e nutrição de calopsitas.",
+      "telephone": "+5511999999999",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "BR"
+      }
+    }
+    </script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Oxanium:wght@600;700;800;900&display=swap" rel="stylesheet">
+
+    <style>
+        /* --- VARIÁVEIS CSS (TEMA ESCURO - AZUL MARINHO PROFUNDO & ÂMBAR QUENTE) --- */
+        :root {
+            --bg-color: #0C192E; 
+            --section-bg-color: #132542; 
+            --card-bg-color: #1B3358;
+            --text-main-color: #FFFFFF; 
+            --text-secondary-color: #A3B8D7; 
+            --accent-color: #F39C12; 
+            --accent-green: #2E7D32;  
+            --accent-glow: rgba(243, 156, 18, 0.22);
+            --green-glow: rgba(46, 125, 50, 0.25);
+            --btn-text-solid: #FFFFFF; 
+            --border-glass: rgba(243, 156, 18, 0.25);
+            --shadow-soft: 0 10px 30px -10px rgba(0, 0, 0, 0.75);
+            --input-bg: rgba(19, 37, 66, 0.9);
+            --gradient-featured: linear-gradient(180deg, rgba(243, 156, 18, 0.12) 0%, #1B3358 100%);
+            --action-gradient: linear-gradient(135deg, #E67E22 0%, #F39C12 50%, #2E7D32 100%); 
+            
+            --title-font: 'Oxanium', sans-serif; 
+            --font-body: 'Montserrat', sans-serif;
+            
+            --max-width: 900px;
+            --section-padding: 60px 20px;
+            --border-radius: 14px; 
+        }
+
+        /* --- TEMA CLARO (CREME BOTÂNICO & AZUL REAL) --- */
+        body.light-theme {
+            --bg-color: #F4F7F6; 
+            --section-bg-color: #FFFFFF; 
+            --card-bg-color: #EAF0F6;
+            --text-main-color: #0C192E; 
+            --text-secondary-color: #4A607A; 
+            --accent-color: #D35400; 
+            --accent-green: #388E3C;
+            --accent-glow: rgba(211, 84, 0, 0.18);
+            --green-glow: rgba(56, 142, 60, 0.18);
+            --btn-text-solid: #FFFFFF; 
+            --border-glass: rgba(211, 84, 0, 0.25);
+            --shadow-soft: 0 10px 30px -10px rgba(12, 25, 46, 0.12);
+            --input-bg: #FFFFFF;
+            --gradient-featured: linear-gradient(180deg, rgba(211, 84, 0, 0.08) 0%, #FFFFFF 100%);
+            --action-gradient: linear-gradient(135deg, #D35400 0%, #2E7D32 100%);
+        }
+
+        /* --- RESET E CLASSES UTILITÁRIAS --- */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: var(--font-body); }
+        html { scroll-behavior: smooth; font-size: 16px; }
+        body { background-color: var(--bg-color); color: var(--text-main-color); line-height: 1.6; overflow-x: hidden; transition: background-color 0.4s ease, color 0.4s ease; }
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; }
+        img { max-width: 100%; height: auto; display: block; }
+        button, a, .card, .btn { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+        
+        .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }
+
+        /* --- ANIMAÇÕES DE SCROLL --- */
+        .fade-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: opacity, transform;
+        }
+        .fade-up.visible { opacity: 1; transform: translateY(0); }
+
+        /* --- BACKGROUND FIXO --- */
+        .bg-fixed {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100vh;
+            background-image: url('https://images.unsplash.com/photo-1552728089-57bdde30beb3?q=80&w=2020&auto=format&fit=crop'); 
+            background-size: cover; background-position: center;
+            z-index: -2; opacity: 0.03; filter: grayscale(80%) contrast(120%); 
+        }
+        body.light-theme .bg-fixed { opacity: 0.04; }
+
+        /* --- CONTAINER PRINCIPAL --- */
+        .container { width: 100%; max-width: var(--max-width); margin: 0 auto; padding: 0 20px; }
+
+        /* --- BOTÕES FLUTUANTES --- */
+        .theme-toggle {
+            position: fixed; top: 20px; right: 20px; z-index: 1000;
+            background: var(--section-bg-color); border: 1px solid var(--border-glass);
+            color: var(--accent-color); width: 45px; height: 45px; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center; cursor: pointer;
+            box-shadow: var(--shadow-soft);
+        }
+        .theme-toggle:hover { transform: scale(1.1); background: var(--action-gradient); color: var(--btn-text-solid); border-color: transparent; }
+        .theme-toggle i { font-size: 1.3rem; }
+
+        .share-container {
+            position: fixed; top: 20px; left: 20px; z-index: 1000;
+            display: flex; flex-direction: column; gap: 10px; align-items: center;
+        }
+        .share-toggle {
+            background: var(--section-bg-color); border: 1px solid var(--border-glass);
+            color: var(--accent-color); width: 45px; height: 45px; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center; cursor: pointer;
+            box-shadow: var(--shadow-soft); transition: all 0.3s ease;
+        }
+        .share-toggle:hover {
+            transform: scale(1.1); background: var(--action-gradient); color: var(--btn-text-solid); border-color: transparent;
+        }
+        .share-toggle i { font-size: 1.2rem; }
+        
+        .share-menu {
+            display: flex; flex-direction: column; gap: 8px;
+            opacity: 0; pointer-events: none; transform: translateY(-10px);
+            transition: all 0.3s ease;
+        }
+        .share-menu.active { opacity: 1; pointer-events: auto; transform: translateY(0); }
+        .share-menu button {
+            background: var(--section-bg-color); border: 1px solid var(--border-glass);
+            color: var(--text-main-color); width: 40px; height: 40px; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center; cursor: pointer;
+            box-shadow: var(--shadow-soft); transition: all 0.3s ease;
+        }
+        .share-menu button:hover {
+            background: var(--action-gradient); color: var(--btn-text-solid); border-color: transparent; transform: scale(1.1);
+        }
+
+        /* --- CABEÇALHO (HERO SECTION) --- */
+        .hero { padding: 80px 20px 40px; text-align: center; }
+        .logo-container { display: flex; justify-content: center; align-items: center; width: 100%; margin-bottom: 25px; }
+        .hero-logo { width: 100%; max-width: 240px; object-fit: contain; border-radius: 50%; box-shadow: 0 0 35px rgba(0,0,0,0.4); border: 3px solid var(--accent-color); background: #FFF; padding: 10px; }
+        .hero-text-block { max-width: 680px; margin: 0 auto 30px; text-align: center; }
+        .hero-title-name { font-family: var(--title-font); font-size: 2rem; font-weight: 800; color: var(--text-main-color); margin-bottom: 12px; letter-spacing: 0.5px; text-transform: uppercase; }
+        .hero-lines { font-size: 1.05rem; color: var(--text-secondary-color); font-weight: 500; line-height: 1.6; margin-bottom: 6px; }
+        .hero-lines strong { color: var(--text-main-color); }
+        
+        .action-grid { display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; }
+        .btn-action {
+            flex: 1; min-width: 160px; max-width: 210px;
+            background: var(--section-bg-color); border: 1px solid var(--border-glass);
+            border-radius: var(--border-radius); padding: 15px; display: flex; flex-direction: column; align-items: center; gap: 8px;
+            box-shadow: var(--shadow-soft);
+        }
+        .btn-action:hover { background: var(--action-gradient); border-color: transparent; transform: translateY(-5px); box-shadow: 0 15px 25px var(--accent-glow); }
+        .btn-action i { font-size: 1.5rem; color: var(--accent-color); transition: 0.3s; }
+        .btn-action span { font-size: 0.85rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; color: var(--text-main-color); }
+        .btn-action:hover i, .btn-action:hover span { color: var(--btn-text-solid); }
+
+        /* --- SEÇÕES GERAIS --- */
+        section { padding: 40px 0; margin-bottom: 20px; }
+        .section-header { margin-bottom: 30px; text-align: center; }
+        .section-header h2 { font-family: var(--title-font); font-size: 2.2rem; color: var(--accent-color); font-weight: 800; text-transform: uppercase; line-height: 1.2; margin-bottom: 10px; letter-spacing: -0.5px;}
+        .section-subtitle { font-size: 1rem; color: var(--text-secondary-color); font-weight: 500; max-width: 700px; margin: 0 auto; }
+
+        /* --- CARDS --- */
+        .card {
+            background: var(--section-bg-color); border: 1px solid var(--border-glass);
+            border-radius: var(--border-radius); padding: 35px 30px; box-shadow: var(--shadow-soft);
+        }
+        
+        /* --- SEÇÃO: SOBRE --- */
+        .about-wrapper { display: flex; flex-direction: column; align-items: center; gap: 40px; text-align: center; }
+        
+        .about-profile-pic { 
+            width: 100%; 
+            max-width: 320px;
+            height: auto; 
+            border-radius: 16px; 
+            object-fit: cover; 
+            border: 2px solid var(--accent-green); 
+            box-shadow: 0 10px 25px var(--green-glow); 
+            flex-shrink: 0; 
+            margin: 0 auto;
+        }
+
+        @media(min-width: 768px) { 
+            .about-wrapper { flex-direction: row; text-align: left; align-items: center; } 
+            .about-profile-pic { margin: 0; }
+        }
+
+        .about-content { flex: 1; }
+        .about-title { font-size: 1.5rem; font-weight: 800; text-transform: uppercase; color: var(--text-main-color); margin-bottom: 15px; font-family: var(--title-font); letter-spacing: -0.5px;}
+        
+        .name-highlight { 
+            font-size: 2.4rem; 
+            font-weight: 900; 
+            background: linear-gradient(135deg, #F39C12 0%, #FFFFFF 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: block; 
+            margin-bottom: 2px; 
+            letter-spacing: -1px; 
+            text-transform: uppercase; 
+            font-family: var(--title-font);
+        }
+        body.light-theme .name-highlight {
+            background: linear-gradient(135deg, #D35400 0%, #0C192E 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .cref-badge {
+            display: inline-block;
+            font-size: 0.85rem;
+            font-weight: 800;
+            color: var(--btn-text-solid);
+            background: var(--accent-green);
+            border: 1px solid var(--border-glass);
+            padding: 4px 12px;
+            border-radius: 4px;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+        
+        .about-text { font-size: 1.05rem; color: var(--text-secondary-color); margin-bottom: 15px; }
+        .highlight { color: var(--accent-color); font-weight: 600; }
+
+        /* --- TRACKER CONTÊINER DOS CARDS --- */
+        .carousel-container { position: relative; width: 100%; display: flex; align-items: center; justify-content: center; }
+        .carousel-wrapper { width: 100%; padding: 10px 0 25px 0; overflow-x: auto; scroll-behavior: smooth; scrollbar-width: none; }
+        .carousel-wrapper::-webkit-scrollbar { display: none; }
+        .carousel-track { display: flex; gap: 20px; }
+        
+        .nav-btn {
+            position: absolute; top: 50%; transform: translateY(-50%);
+            background: var(--section-bg-color); border: 1px solid var(--border-glass);
+            color: var(--accent-color); width: 45px; height: 45px; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center; cursor: pointer;
+            z-index: 10; box-shadow: var(--shadow-soft); transition: 0.3s;
+        }
+        .nav-btn:hover { background: var(--action-gradient); color: var(--btn-text-solid); border-color: transparent; }
+        .nav-btn.prev { left: -25px; }
+        .nav-btn.next { right: -25px; }
+        @media(max-width: 768px) {
+            .nav-btn.prev { left: -10px; }
+            .nav-btn.next { right: -10px; }
+        }
+
+        /* --- CARDS DE CAPÍTULOS / RESULTADOS --- */
+        .resultado-card-novo {
+            flex: 0 0 310px;
+            background: var(--card-bg-color);
+            border: 1px solid var(--border-glass);
+            border-radius: var(--border-radius);
+            padding: 20px;
+            box-shadow: var(--shadow-soft);
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .result-image-slider-container {
+            position: relative;
+            width: 100%;
+            height: 280px;
+            border-radius: 8px;
+            overflow: hidden;
+            background: #08101E; 
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+        }
+        body.light-theme .result-image-slider-container {
+            background: #D9E2EC;
+        }
+        
+        .result-img-box {
+            width: 100%; height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+            gap: 12px;
+        }
+        .result-img-box i { font-size: 3.5rem; color: var(--accent-color); }
+        .result-img-box h4 { font-family: var(--title-font); font-size: 1.2rem; color: var(--text-main-color); }
+        
+        .result-tag {
+            position: absolute; top: 12px; left: 12px;
+            background: var(--accent-green); color: #FFFFFF; font-size: 0.7rem;
+            font-weight: 800; text-transform: uppercase; letter-spacing: 1px;
+            padding: 4px 10px; border-radius: 4px;
+            z-index: 3;
+        }
+
+        .result-meta {
+            text-align: center;
+            border-top: 1px dashed var(--border-glass);
+            padding-top: 12px;
+        }
+        .result-meta h3 { font-family: var(--title-font); font-size: 1.1rem; color: var(--text-main-color); margin-bottom: 4px; text-transform: uppercase; }
+        .result-meta p { font-size: 0.85rem; color: var(--accent-color); font-weight: 700; }
+
+        @media(max-width: 400px) {
+            .resultado-card-novo { flex: 0 0 100%; }
+        }
+
+        /* --- PLANOS CARDS --- */
+        .plan-card {
+            flex: 0 0 290px;
+            background: var(--card-bg-color); border: 1px solid var(--border-glass);
+            border-radius: var(--border-radius); padding: 30px 18px; box-shadow: var(--shadow-soft);
+            display: flex; flex-direction: column; position: relative; text-align: center;
+        }
+        .plan-card.featured { background: var(--gradient-featured); border-color: var(--accent-color); border-width: 2px; }
+        .plan-badge { position: absolute; top: -15px; left: 50%; transform: translateX(-50%); background: var(--action-gradient); color: var(--btn-text-solid); padding: 6px 18px; font-size: 0.75rem; font-weight: 800; text-transform: uppercase; border-radius: 4px; letter-spacing: 1px; white-space: nowrap; box-shadow: 0 8px 15px var(--accent-glow); font-family: var(--title-font); }
+        .plan-title { font-family: var(--title-font); font-size: 1.35rem; font-weight: 800; text-transform: uppercase; color: var(--text-main-color); margin-bottom: 20px; text-align: center; margin-top: 15px; letter-spacing: -0.5px; line-height: 1.2; }
+        .gender-highlight { display: table; font-size: 0.75rem; font-weight: 800; color: var(--text-main-color); border: 1px solid var(--border-glass); padding: 6px 14px; border-radius: 4px; text-transform: uppercase; margin: 0 auto 10px; background: rgba(255,255,255,0.03); }
+        
+        .plan-features { margin-bottom: 25px; flex-grow: 1; text-align: left; }
+        .plan-features li { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; font-size: 0.95rem; color: var(--text-secondary-color); font-weight: 500; }
+        .plan-features i { font-size: 0.9rem; margin-top: 4px; }
+        .plan-features i.fa-check, .plan-features i.fa-heart, .plan-features i.fa-star { color: var(--accent-color); }
+
+        /* Botões Base */
+        .btn-solid { width: 100%; background: var(--action-gradient); color: var(--btn-text-solid); border: none; border-radius: 8px; padding: 16px; font-weight: 800; text-transform: uppercase; font-size: 0.9rem; cursor: pointer; text-align: center; letter-spacing: 1px; font-family: var(--title-font); }
+        .btn-outline { width: 100%; background: transparent; color: var(--text-main-color); border: 1px solid var(--accent-color); border-radius: 8px; padding: 15px; font-weight: 800; text-transform: uppercase; font-size: 0.9rem; cursor: pointer; text-align: center; letter-spacing: 1px; font-family: var(--title-font); }
+        .btn-solid:hover, .btn-outline:hover { transform: translateY(-3px); box-shadow: 0 10px 25px var(--accent-glow); }
+        .btn-outline:hover { background: var(--action-gradient); color: var(--btn-text-solid); border-color: transparent; }
+
+        /* --- ACORDEÃO / FAQ --- */
+        .faq-container { display: flex; flex-direction: column; gap: 15px; }
+        .faq-item { background: var(--section-bg-color); border: 1px solid var(--border-glass); border-radius: var(--border-radius); box-shadow: var(--shadow-soft); overflow: hidden; transition: all 0.3s ease; }
+        .faq-item:hover { border-color: var(--accent-color); }
+        .faq-item summary { padding: 20px; font-weight: 800; color: var(--text-main-color); cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.5px; font-family: var(--title-font); }
+        .faq-item summary::after { content: '\f078'; font-family: 'Font Awesome 6 Free'; font-weight: 900; color: var(--accent-color); transition: transform 0.3s ease; font-size: 0.9rem; }
+        .faq-item[open] summary { color: var(--accent-color); }
+        .faq-item[open] summary::after { transform: rotate(180deg); }
+        .faq-body { padding: 0 20px 20px 20px; color: var(--text-secondary-color); font-size: 0.95rem; line-height: 1.6; font-weight: 500; }
+
+        /* --- FORMULÁRIO --- */
+        .form-group { margin-bottom: 20px; } 
+        .form-label { display: block; font-size: 0.85rem; color: var(--text-main-color); margin-bottom: 8px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; }
+        .form-input, .form-select { width: 100%; padding: 15px; border-radius: 8px; border: 1px solid var(--border-glass); background: var(--input-bg); color: var(--text-main-color); font-size: 1rem; outline: none; transition: border-color 0.3s; font-weight: 500; }
+        textarea.form-input { resize: vertical; min-height: 80px; }
+        .form-input:focus, .form-select:focus { border-color: var(--accent-color); box-shadow: 0 0 10px var(--accent-glow); }
+        .form-row { display: flex; gap: 15px; flex-wrap: wrap; }
+        .form-row .form-group { flex: 1; min-width: 130px; }
+
+        /* --- CTA FINAL --- */
+        .cta-final { background: var(--action-gradient); border-radius: var(--border-radius); padding: 40px 20px; text-align: center; border: 1px solid var(--border-glass); display: block; margin-bottom: 40px; }
+        .cta-final:hover { transform: translateY(-5px); box-shadow: 0 20px 40px var(--accent-glow); }
+        .cta-final h2 { font-family: var(--title-font); font-size: 2.2rem; color: var(--btn-text-solid); margin-bottom: 10px; font-weight: 800; text-transform: uppercase; line-height: 1.2; letter-spacing: -0.5px; }
+        .cta-final p { color: var(--btn-text-solid); opacity: 0.95; margin-bottom: 25px; font-weight: 600; }
+        .cta-btn-inner { background: var(--section-bg-color); color: var(--text-main-color); display: inline-flex; align-items: center; gap: 10px; padding: 15px 35px; border-radius: 8px; font-weight: 800; text-transform: uppercase; font-size: 0.95rem; letter-spacing: 1px; box-shadow: 0 10px 20px rgba(0,0,0,0.2); font-family: var(--title-font); }
+        body.light-theme .cta-btn-inner { background: #FFFFFF; color: var(--text-main-color); }
+        .cta-btn-inner i { color: var(--accent-color); font-size: 1.2rem; }
+
+        /* --- FOOTER --- */
+        footer { text-align: center; padding: 30px 20px; border-top: 1px solid var(--border-glass); font-size: 0.85rem; color: var(--text-secondary-color); margin-top: 20px; }
+        .footer-socials { display: flex; justify-content: center; gap: 20px; margin-bottom: 15px; }
+        .footer-socials a { font-size: 1.5rem; color: var(--text-main-color); }
+        .footer-socials a:hover { color: var(--accent-color); transform: translateY(-3px); }
+        
+        @media (max-width: 480px) {
+            .section-header h2 { font-size: 1.8rem; }
+            .card { padding: 25px 20px; }
+            .plan-card { flex: 0 0 100%; }
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-fixed"></div>
+
+    <div class="share-container">
+        <button class="share-toggle" onclick="toggleShareMenu()" aria-label="Compartilhar Link">
+            <i class="fas fa-share-alt"></i>
+        </button>
+        <div class="share-menu" id="shareMenu">
+            <button onclick="shareLink('whatsapp')" aria-label="Compartilhar no WhatsApp"><i class="fab fa-whatsapp"></i></button>
+            <button onclick="shareLink('facebook')" aria-label="Compartilhar no Facebook"><i class="fab fa-facebook-f"></i></button>
+            <button onclick="shareLink('tiktok')" aria-label="Copiar link para TikTok"><i class="fab fa-tiktok"></i></button>
+            <button onclick="shareLink('youtube')" aria-label="Copiar link para YouTube"><i class="fab fa-youtube"></i></button>
+        </div>
+    </div>
+
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Alternar Tema Claro/Escuro">
+        <i class="fas fa-sun"></i>
+    </button>
+
+    <main class="container">
+        
+        <!-- HERO SECTION -->
+        <header class="hero fade-up">
+            <div class="logo-container">
+                <!-- Substitua pelo arquivo real da logo do Jhol -->
+                <img src="https://images.unsplash.com/photo-1552728089-57bdde30beb3?q=80&w=300&auto=format&fit=crop" alt="Logotipo Jhol e Suas Aves" class="hero-logo">
+            </div>
+            
+            <div class="hero-text-block">
+                <h2 class="hero-title-name">Jhol & Suas Aves 🦜</h2>
+                <p class="hero-lines">💛 <strong>Amor que cuida, companhia que encanta.</strong></p>
+                <p class="hero-lines">🔥 Guia Completo: Do iniciante ao criador experiente.</p>
+                <p class="hero-lines">📊 Tudo sobre alimentação, manejo, saúde e amansamento para garantir <strong>vida longa à sua calopsita</strong>.</p>
+            </div>
+            
+            <nav class="action-grid" aria-label="Links principais">
+                <a href="#ebook-secao" class="btn-action">
+                    <i class="fas fa-book-open"></i> <span>Conhecer o E-book</span>
+                </a>
+                <a href="#consultoria-online" class="btn-action">
+                    <i class="fas fa-user-md"></i> <span>Consultoria VIP</span>
+                </a>
+                <a href="https://wa.me/5511999999999" class="btn-action">
+                    <i class="fab fa-whatsapp"></i> <span>Falar no WhatsApp</span>
+                </a>
+            </nav>
+        </header>
+
+        <!-- SOBRE O PROJETO -->
+        <section id="sobre">
+            <div class="section-header fade-up">
+                <h2>O Criador & Especialista</h2>
+            </div>
+            <article class="card about-wrapper fade-up" style="transition-delay: 0.1s;">
+                <img src="https://images.unsplash.com/photo-1520808663317-647b476a81b9?q=80&w=400&auto=format&fit=crop" alt="Foto Jhol com Calopsita" class="about-profile-pic">
+                
+                <div class="about-content">
+                    <h3 class="about-title">
+                        <span class="name-highlight">Jhol & Suas Aves</span> 
+                        <div class="cref-badge">Manejo & Psitacídeos</div>
+                        <span style="font-family: var(--font-body); font-size: 1.1rem; text-transform: uppercase; font-weight: 700; color: var(--text-secondary-color); display: block; margin-top: 5px;">Criador Experiente & Consultor Comportamental</span>
+                    </h3>
+                    
+                    <p class="about-text">
+                        A criação de calopsitas vai muito além de oferecer sementes e água. Sou o fundado do projeto <strong>Jhol & Suas Aves</strong>, dedicado a desmistificar o manejo de psitacídeos e ensinar tutores a construírem um vínculo inquebrável com suas aves.
+                    </p>
+
+                    <p class="about-text">
+                        Muitas aves sofrem com dietas inadequadas, gaiolas estressantes e manejo incorreto por simples falta de informação. Reuni anos de prática no nosso <strong>Guia Completo</strong> e em nossa <strong>Consultoria VIP</strong> para garantir que você tenha um amigo dócil, saudável e feliz cantando na sua casa.
+                    </p>
+
+                    <p class="about-text" style="font-weight: 700; color: var(--accent-color); text-transform: uppercase; letter-spacing: 0.5px; margin-top: 20px;">
+                        Calopsitas não são apenas aves, são amigos para a vida toda!
+                    </p>
+                </div>
+            </article>
+        </section>
+
+        <!-- O QUE VOCÊ VAI APRENDER (DESTAQUES DO E-BOOK) -->
+        <section id="metodologia">
+            <div class="section-header fade-up">
+                <h2>O Que Você Vai Aprender</h2>
+                <span class="section-subtitle">Um manual definitivo e prático dividido em pilares essenciais.</span>
+            </div>
+            <article class="card fade-up" style="text-align: left;">
+                <h3 class="about-title" style="margin-bottom: 20px; text-align: center; color: var(--accent-color);">
+                    GUIA COMPLETO PARA CRIAR CALOPSITAS
+                </h3>
+                <p class="about-text" style="margin-bottom: 15px; font-weight: 600;">
+                    Sem mitos da internet. Nosso material foi desenhado para resolver os maiores desafios de quem tem uma ave em casa através de 6 módulos fundamentais:
+                </p>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; margin: 20px 0;">
+                    <div style="background: rgba(255,255,255,0.03); padding: 15px; border-radius: 8px; border-left: 3px solid var(--accent-green);">
+                        <strong style="color: var(--text-main-color); display: block; margin-bottom: 5px;"><i class="fas fa-home" style="color: var(--accent-green);"></i> 1. O Ambiente Ideal</strong>
+                        <span style="font-size: 0.9rem; color: var(--text-secondary-color);">Gaiolas corretas (mín. 60x40x40cm), espaçamento de grades e poleiros naturais.</span>
+                    </div>
+                    <div style="background: rgba(255,255,255,0.03); padding: 15px; border-radius: 8px; border-left: 3px solid var(--accent-color);">
+                        <strong style="color: var(--text-main-color); display: block; margin-bottom: 5px;"><i class="fas fa-utensils" style="color: var(--accent-color);"></i> 2. Alimentação Correta</strong>
+                        <span style="font-size: 0.9rem; color: var(--text-secondary-color);">A transição para ração extrusada, frutas permitidas e alimentos estritamente proibidos.</span>
+                    </div>
+                    <div style="background: rgba(255,255,255,0.03); padding: 15px; border-radius: 8px; border-left: 3px solid var(--accent-green);">
+                        <strong style="color: var(--text-main-color); display: block; margin-bottom: 5px;"><i class="fas fa-heartbeat" style="color: var(--accent-green);"></i> 3. Saúde & Prevenção</strong>
+                        <span style="font-size: 0.9rem; color: var(--text-secondary-color);">Como identificar sinais silenciosos de doenças, cuidados com penas e higiene.</span>
+                    </div>
+                    <div style="background: rgba(255,255,255,0.03); padding: 15px; border-radius: 8px; border-left: 3px solid var(--accent-color);">
+                        <strong style="color: var(--text-main-color); display: block; margin-bottom: 5px;"><i class="fas fa-hand-holding-heart" style="color: var(--accent-color);"></i> 4. Amansamento & Treino</strong>
+                        <span style="font-size: 0.9rem; color: var(--text-secondary-color);">Técnicas de repetição para ensinar assobios, tirar o medo da mão e socializar.</span>
+                    </div>
+                </div>
+
+                <p class="about-text" style="margin-bottom: 0; font-weight: 700; text-align: center; color: var(--accent-color); margin-top: 25px;">
+                    Mais de 30 páginas de puro conteúdo prático com ilustrações exclusivas!
+                </p>
+            </article>
+        </section>
+
+        <!-- CARROSSEL DE CAPÍTULOS / PREVISÃO DO E-BOOK -->
+        <section id="resultados">
+            <div class="section-header fade-up">
+                <h2>Por Dentro do E-book</h2>
+                <span class="section-subtitle">Deslize para ver os principais capítulos do nosso guia digital.</span>
+            </div>
+
+            <div class="carousel-container fade-up">
+                <button class="nav-btn prev" onclick="scrollCarousel('resultados-track', -340)" aria-label="Voltar Card"><i class="fas fa-chevron-left"></i></button>
+                
+                <div class="carousel-wrapper" id="resultados-track">
+                    <div class="carousel-track">
+                        
+                        <!-- CAPÍTULO 1 -->
+                        <article class="resultado-card-novo">
+                            <div class="result-image-slider-container">
+                                <span class="result-tag">Capítulo 01</span>
+                                <div class="result-img-box">
+                                    <i class="fas fa-feather-alt"></i>
+                                    <h4>O Que é uma Calopsita</h4>
+                                    <p style="font-size: 0.85rem; color: var(--text-secondary-color); padding: 0 10px;">Origem, expectativa de vida (10 a 20 anos) e comportamento na natureza.</p>
+                                </div>
+                            </div>
+                            <div class="result-meta">
+                                <h3>Conhecendo a Espécie</h3>
+                                <p>Foco: Comportamento</p>
+                            </div>
+                        </article>
+
+                        <!-- CAPÍTULO 2 -->
+                        <article class="resultado-card-novo">
+                            <div class="result-image-slider-container">
+                                <span class="result-tag" style="background: var(--accent-color);">Capítulo 03</span>
+                                <div class="result-img-box">
+                                    <i class="fas fa-apple-alt" style="color: var(--accent-green);"></i>
+                                    <h4>Alimentação Correta</h4>
+                                    <p style="font-size: 0.85rem; color: var(--text-secondary-color); padding: 0 10px;">O perigo de dieta 100% sementes. Guia de extrusadas, legumes e frutas seguras.</p>
+                                </div>
+                            </div>
+                            <div class="result-meta">
+                                <h3>Nutrição Avançada</h3>
+                                <p>Foco: Longevidade</p>
+                            </div>
+                        </article>
+
+                        <!-- CAPÍTULO 3 -->
+                        <article class="resultado-card-novo">
+                            <div class="result-image-slider-container">
+                                <span class="result-tag">Capítulo 06</span>
+                                <div class="result-img-box">
+                                    <i class="fas fa-music"></i>
+                                    <h4>Treino & Socialização</h4>
+                                    <p style="font-size: 0.85rem; color: var(--text-secondary-color); padding: 0 10px;">Passo a passo para eliminar bicadas, acostumar no dedo e ensinar cantos.</p>
+                                </div>
+                            </div>
+                            <div class="result-meta">
+                                <h3>Amansamento Fácil</h3>
+                                <p>Foco: Vínculo com Dono</p>
+                            </div>
+                        </article>
+
+                        <!-- CAPÍTULO 4 -->
+                        <article class="resultado-card-novo">
+                            <div class="result-image-slider-container">
+                                <span class="result-tag" style="background: var(--accent-color);">Capítulo 08</span>
+                                <div class="result-img-box">
+                                    <i class="fas fa-egg" style="color: #E67E22;"></i>
+                                    <h4>Guia de Reprodução</h4>
+                                    <p style="font-size: 0.85rem; color: var(--text-secondary-color); padding: 0 10px;">Como preparar o ninho, alimentação reforçada para filhotes e cuidados gerais.</p>
+                                </div>
+                            </div>
+                            <div class="result-meta">
+                                <h3>Criador Experiente</h3>
+                                <p>Foco: Reprodução Segura</p>
+                            </div>
+                        </article>
+
+                    </div>
+                </div>
+
+                <button class="nav-btn next" onclick="scrollCarousel('resultados-track', 340)" aria-label="Avançar Card"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </section>
+
+        <!-- SEÇÃO DO E-BOOK (COMPRA DIRETA) -->
+        <section id="ebook-secao">
+            <div class="section-header fade-up">
+                <h2>Guia Completo em E-book 📖</h2>
+                <span class="section-subtitle">O conhecimento que você precisa com acesso imediato no seu celular ou computador!</span>
+            </div>
+
+            <div class="carousel-container fade-up">
+                <div class="carousel-wrapper" style="max-width: 380px; margin: 0 auto;">
+                    <article class="plan-card featured" style="padding: 35px 25px; width: 100%;">
+                        <span class="plan-badge">🔥 MAIS VENDIDO</span>
+                        <span class="gender-highlight"><i class="fas fa-file-pdf"></i> Entrega Imediata por E-mail</span>
+                        <h3 class="plan-title">E-book Guia Completo</h3>
+                        
+                        <div style="margin: 15px 0; font-size: 2rem; font-weight: 900; color: var(--accent-color); font-family: var(--title-font);">
+                            <span style="font-size: 1rem; color: var(--text-secondary-color); text-decoration: line-through; display: block; font-weight: 500;">De R$ 67,90</span>
+                            R$ 37,90 <span style="font-size: 0.8rem; font-weight: 600; color: var(--text-main-color);">à vista</span>
+                        </div>
+
+                        <ul class="plan-features" style="border-top: 1px dashed var(--border-glass); padding-top: 15px;">
+                            <li><i class="fas fa-check"></i> 33 Capítulos Práticos e Ilustrados</li>
+                            <li><i class="fas fa-check"></i> Tabela de Alimentos Permitidos e Proibidos</li>
+                            <li><i class="fas fa-check"></i> Guia Passo a Passo de Amansamento</li>
+                            <li><i class="fas fa-check"></i> Manual de Primeiros Socorros e Saúde</li>
+                            <li><i class="fas fa-star"></i> Atualizações Gratuitas do Material</li>
+                        </ul>
+                        
+                        <!-- Substitua o link pelo seu checkout da Kiwify, Hotmart, etc. -->
+                        <a href="https://wa.me/5511999999999?text=Ol%C3%A1%20Jhol!%20Quero%20comprar%20o%20E-book%20Guia%20Completo%20para%20Criar%20Calopsitas." target="_blank" class="btn-solid" style="display: block;">
+                            <i class="fas fa-shopping-cart"></i> Comprar E-book Agora
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PLANOS DE CONSULTORIA VIP -->
+        <section id="consultoria-online">
+            <div class="section-header fade-up">
+                <h2>Consultoria Individual VIP 💬</h2>
+                <span class="section-subtitle">Sua ave está com desvio de comportamento, arisca ou você quer iniciar uma criação profissional? Eu te ajudo pessoalmente via WhatsApp!</span>
+            </div>
+
+            <div class="carousel-container fade-up">
+                <button class="nav-btn prev" onclick="scrollCarousel('presenciais-track', -300)" aria-label="Voltar"><i class="fas fa-chevron-left"></i></button>
+
+                <div class="carousel-wrapper" id="presenciais-track">
+                    <div class="carousel-track">
+                        
+                        <!-- Consultoria Avulsa -->
+                        <article class="plan-card">
+                            <span class="gender-highlight">Suporte Rápido</span>
+                            <h3 class="plan-title">Consultoria Express</h3>
+                            <ul class="plan-features" style="border-top: 1px dashed var(--border-glass); padding-top: 15px;">
+                                <li><i class="fas fa-video"></i> 1 Chamada de Vídeo (45 min)</li>
+                                <li><i class="fas fa-search"></i> Análise do Ambiente e Gaiola</li>
+                                <li><i class="fas fa-list"></i> Ajuste Imediato de Dieta</li>
+                                <li><i class="fas fa-clock"></i> 7 Dias de Tira-Dúvidas no WhatsApp</li>
+                            </ul>
+                            <button onclick="escolherPlano('Consultoria Express (1 Sessão)')" class="btn-outline">Solicitar Vaga</button>
+                        </article>
+
+                        <!-- Consultoria Acompanhamento -->
+                        <article class="plan-card featured">
+                            <span class="plan-badge">🏆 RECOMENDADO</span>
+                            <span class="gender-highlight">Amansamento & Correção</span>
+                            <h3 class="plan-title">Plano Mensal VIP</h3>
+                            <ul class="plan-features" style="border-top: 1px dashed var(--border-glass); padding-top: 15px;">
+                                <li><i class="fas fa-book"></i> <strong>E-book Guia Completo Incluso</strong></li>
+                                <li><i class="fas fa-video"></i> 2 Chamadas de Vídeo no Mês</li>
+                                <li><i class="fas fa-user-check"></i> Cronograma de Amansamento Diário</li>
+                                <li><i class="fas fa-heart"></i> Correção de Gritos e Mordidas</li>
+                                <li><i class="fas fa-whatsapp"></i> Suporte Direto no WhatsApp por 30 dias</li>
+                            </ul>
+                            <button onclick="escolherPlano('Consultoria Mensal VIP com E-book')" class="btn-solid">Garantir Acompanhamento</button>
+                        </article>
+
+                        <!-- Consultoria Criadores -->
+                        <article class="plan-card">
+                            <span class="gender-highlight">Foco Reprodução</span>
+                            <h3 class="plan-title">Mentoria Criador</h3>
+                            <ul class="plan-features" style="border-top: 1px dashed var(--border-glass); padding-top: 15px;">
+                                <li><i class="fas fa-dna"></i> Orientação de Genética e Mutações</li>
+                                <li><i class="fas fa-egg"></i> Manejo de Ninhos e Incubação</li>
+                                <li><i class="fas fa-syringe"></i> Suporte na Papinha e Desmame</li>
+                                <li><i class="fas fa-whatsapp"></i> Acompanhamento Completo da Ninhada</li>
+                            </ul>
+                            <button onclick="escolherPlano('Mentoria para Criadores / Reprodução')" class="btn-outline">Solicitar Vaga</button>
+                        </article>
+
+                    </div>
+                </div>
+
+                <button class="nav-btn next" onclick="scrollCarousel('presenciais-track', 300)" aria-label="Avançar"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </section>
+
+        <!-- COMO FUNCIONA / FAQ -->
+        <section id="entregas">
+            <div class="section-header fade-up">
+                <h2>Dúvidas Frequentes</h2>
+                <span class="section-subtitle">Tudo o que você precisa saber sobre o guia digital e a consultoria.</span>
+            </div>
+
+            <div class="faq-container">
+                <details class="faq-item fade-up" style="transition-delay: 0.1s;">
+                    <summary>1. Como recebo o E-book após a compra?</summary>
+                    <div class="faq-body">
+                        O envio é 100% digital e imediato! Assim que o pagamento for confirmado, você receberá um link de download no seu e-mail e no WhatsApp para ler no celular, tablet ou computador.
+                    </div>
+                </details>
+
+                <details class="faq-item fade-up" style="transition-delay: 0.15s;">
+                    <summary>2. Minha calopsita é muito arisca e morde, o guia ajuda?</summary>
+                    <div class="faq-body">
+                        Sim! Dedicamos um módulo inteiro sobre psicologia das aves, eliminação de estresse e técnicas de aproximação gradual para transformar aves ariscas em companheiras dóceis.
+                    </div>
+                </details>
+
+                <details class="faq-item fade-up" style="transition-delay: 0.2s;">
+                    <summary>3. Como funciona a Consultoria Online no WhatsApp?</summary>
+                    <div class="faq-body">
+                        Após agendarmos, você me enviará vídeos e fotos da sua ave, gaiola e rotina. Faremos uma análise em vídeo chamada ou áudios detalhados e montarei um plano de ação exclusivo para o seu caso.
+                    </div>
+                </details>
+
+                <details class="faq-item fade-up" style="transition-delay: 0.25s;">
+                    <summary>4. Qual a diferença de ração extrusada para sementes?</summary>
+                    <div class="faq-body">
+                        As sementes (como girassol) possuem muita gordura e baixo valor proteico, podendo causar problemas hepáticos na ave. No nosso guia e consultoria ensinamos a fazer a transição segura para a ração extrusada, que é completa e balanceada.
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <!-- FORMULÁRIO DE APLICAÇÃO -->
+        <section id="aplicacao">
+            <div class="section-header fade-up">
+                <h2>Formulário do Criador</h2>
+                <span class="section-subtitle">Preencha os dados abaixo para que o Jhol analise o perfil da sua ave e entre em contato via WhatsApp.</span>
+            </div>
+            
+            <form class="card fade-up" onsubmit="enviarAnamnese(event)">
+                <div class="form-group">
+                    <label class="form-label" for="planSelect">Interesse Principal</label>
+                    <select id="planSelect" class="form-select" required>
+                        <option value="Quero recomendação do Jhol" selected>Ainda não sei / Quero recomendação do Jhol</option>
+                        <option value="Apenas o E-book Guia Completo">Apenas o E-book Guia Completo</option>
+                        <option value="Consultoria Express (1 Sessão)">Consultoria Express (1 Sessão)</option>
+                        <option value="Consultoria Mensal VIP + E-book">Consultoria Mensal VIP + E-book</option>
+                        <option value="Mentoria para Reprodução">Mentoria para Reprodução</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="clientName">Seu Nome</label>
+                    <input type="text" id="clientName" class="form-input" placeholder="Ex: Mariana Silva" required>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label" for="birdCount">Quantas aves você tem?</label>
+                        <input type="number" id="birdCount" class="form-input" placeholder="Ex: 1" required min="0" max="100">
+                    </div>
+                     <div class="form-group">
+                        <label class="form-label" for="birdAge">Idade aproximada da(s) ave(s)</label>
+                        <input type="text" id="birdAge" class="form-input" placeholder="Ex: 4 meses / Não sei" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                     <div class="form-group">
+                        <label class="form-label" for="dietSelect">Base da alimentação atual</label>
+                        <select id="dietSelect" class="form-select" required>
+                            <option value="Apenas mistura de sementes">Apenas mistura de sementes</option>
+                            <option value="Sementes e algumas frutas">Sementes e algumas frutas</option>
+                            <option value="Ração extrusada e sementes" selected>Ração extrusada e sementes</option>
+                            <option value="100% Ração extrusada e vegetais">100% Ração extrusada e vegetais</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="behaviorSelect">Comportamento da ave</label>
+                        <select id="behaviorSelect" class="form-select" required>
+                            <option value="Super mansa e carinhosa">Super mansa e carinhosa</option>
+                            <option value="Um pouco desconfiada" selected>Um pouco desconfiada / Assustada</option>
+                            <option value="Arisca / Morde com frequência">Arisca / Morde com frequência</option>
+                            <option value="Apresenta gritos excessivos">Apresenta gritos excessivos</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="goalInput">Qual seu maior desafio ou dúvida com sua ave hoje?</label>
+                    <textarea id="goalInput" class="form-input" placeholder="Ex: Minha calopsita não quer comer ração, foge da minha mão, está arrancando penas ou quero começar a reproduzir..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-solid" style="margin-top: 10px; padding: 18px;">
+                    <i class="fab fa-whatsapp"></i> Enviar Avaliação Para Jhol no WhatsApp
+                </button>
+            </form>
+        </section>
+
+        <!-- CTA FINAL -->
+        <a href="https://wa.me/5511999999999" class="cta-final fade-up">
+            <h2>Sua calopsita merece o melhor cuidado!</h2>
+            <p>Clique no botão abaixo e fale diretamente com o Jhol para garantir seu guia ou consultoria.</p>
+            <div class="cta-btn-inner">
+                <i class="fab fa-whatsapp"></i> Falar com o Jhol Agora
+            </div>
+        </a>
+
+    </main>
+
+    <footer class="container fade-up">
+        <div class="footer-socials">
+            <a href="https://instagram.com/" aria-label="Instagram Jhol e suas aves"><i class="fab fa-instagram"></i></a>
+            <a href="https://tiktok.com/" aria-label="TikTok Jhol e suas aves"><i class="fab fa-tiktok"></i></a>
+            <a href="https://youtube.com/" aria-label="YouTube Jhol e suas aves"><i class="fab fa-youtube"></i></a>
+        </div>
+        <p>&copy; 2026 Jhol & suas aves. Todos os direitos reservados. Amor que cuida, companhia que encanta.</p>
+    </footer>
+
+    <script>
+        // --- 1. Sistema de Scroll Animations ---
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.15 
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target); 
+                    }
+                });
+            }, observerOptions);
+
+            const fadeElements = document.querySelectorAll('.fade-up');
+            fadeElements.forEach(el => observer.observe(el));
+        });
+
+        // --- 2. Função de Navegação Geral do Carrossel de Cards ---
+        function scrollCarousel(containerId, scrollOffset) {
+            const container = document.getElementById(containerId);
+            if (container) {
+                container.scrollBy({
+                    left: scrollOffset,
+                    behavior: 'smooth'
+                });
+            }
+        }
+
+        // --- 3. Sistema de Troca de Tema ---
+        function toggleTheme() {
+            const body = document.body;
+            body.classList.toggle('light-theme');
+            const icon = document.querySelector('.theme-toggle i');
+            
+            if(body.classList.contains('light-theme')){ 
+                icon.classList.replace('fa-sun', 'fa-moon'); 
+                localStorage.setItem('theme-jhol', 'light'); 
+            } else { 
+                icon.classList.replace('fa-moon', 'fa-sun'); 
+                localStorage.setItem('theme-jhol', 'dark'); 
+            }
+        }
+        
+        if(localStorage.getItem('theme-jhol') === 'light' || 
+          (!localStorage.getItem('theme-jhol') && window.matchMedia('(prefers-color-scheme: light)').matches)) { 
+            document.body.classList.add('light-theme'); 
+            document.querySelector('.theme-toggle i').classList.replace('fa-sun', 'fa-moon'); 
+        }
+
+        // --- 4. Sistema do Menu de Compartilhamento ---
+        function toggleShareMenu() {
+            const menu = document.getElementById('shareMenu');
+            menu.classList.toggle('active');
+        }
+
+        document.addEventListener('click', function(event) {
+            const shareContainer = document.querySelector('.share-container');
+            const shareMenu = document.getElementById('shareMenu');
+            if (!shareContainer.contains(event.target) && shareMenu.classList.contains('active')) {
+                shareMenu.classList.remove('active');
+            }
+        });
+
+        function shareLink(platform) {
+            const url = encodeURIComponent(window.location.href);
+            const text = encodeURIComponent('Confira o Guia Completo e Consultoria para Calopsitas do Jhol & Suas Aves: ');
+            
+            if (platform === 'whatsapp') {
+                window.open(`https://api.whatsapp.com/send?text=${text}${url}`, '_blank');
+            } else if (platform === 'facebook') {
+                window.open(`https://www.facebook.com/sharer/sharer.php?u=${url}`, '_blank');
+            } else {
+                navigator.clipboard.writeText(window.location.href).then(() => {
+                    alert(`Link copiado com sucesso para compartilhar no seu ${platform === 'tiktok' ? 'TikTok' : 'YouTube'}.`);
+                    document.getElementById('shareMenu').classList.remove('active');
+                });
+            }
+        }
+
+        // --- 5. Envio do formulário via WhatsApp ---
+        function enviarAnamnese(event) {
+            event.preventDefault(); 
+
+            const plano = document.getElementById('planSelect').value;
+            const nome = document.getElementById('clientName').value;
+            const qtdAves = document.getElementById('birdCount').value;
+            const idadeAves = document.getElementById('birdAge').value;
+            const dieta = document.getElementById('dietSelect').value;
+            const comportamento = document.getElementById('behaviorSelect').value;
+            const desafio = document.getElementById('goalInput').value;
+            
+            const message = `Olá Jhol! Preenchi o formulário no site e gostaria de orientação para minhas calopsitas:%0A%0A*--- DADOS DO CRIADOR ---*%0A*Nome:* ${nome}%0A*Interesse:* ${plano}%0A*Qtd de Aves:* ${qtdAves}%0A*Idade das Aves:* ${idadeAves}%0A%0A*--- MANEJO ATUAL ---*%0A*Alimentação Base:* ${dieta}%0A*Comportamento:* ${comportamento}%0A%0A*--- PRINCIPAL DÚVIDA / DESAFIO ---*%0A${desafio}`;
+            
+            // Substitua o número abaixo pelo WhatsApp do Jhol (com DDD e Código do País 55)
+            window.open(`https://wa.me/5511999999999?text=${message}`, '_blank');
+        }
+
+        // --- 6. Botões rápidos de planos ---
+        function escolherPlano(plano) {
+            const message = `Olá Jhol! Gostaria de saber mais detalhes e valores sobre: *${plano}*.`;
+            window.open(`https://wa.me/5511999999999?text=${message}`, '_blank');
+        }
+    </script>
+</body>
+</html>
